@@ -1,0 +1,7 @@
+{
+  "name": "ai-app",
+  "version": "1.0.0",
+  "main": "api/index.js",
+  "type": "commonjs",
+  "dependencies": {}
+}
